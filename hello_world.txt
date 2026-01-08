@@ -1,0 +1,1 @@
+This is The Odin Project teaching someone How to become a fullstack developer.
